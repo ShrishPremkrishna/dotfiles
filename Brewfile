@@ -86,6 +86,8 @@ cask "signal"
 cask "pgadmin4"
 cask "windsurf"
 
+cask "microsoft-outlook"
+
 # NEW, testing
 
 brew "asdf"
